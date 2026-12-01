@@ -1,6 +1,12 @@
 ---
 linuxuser:
+  - monat: 12
+    inhalt: |-
+      01.12.2026
 
+      - Stefan hört auf
+
+    editor: dewomser
 
   - monat: 11
     inhalt: |-
