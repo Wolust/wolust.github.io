@@ -5,8 +5,14 @@ linuxuser:
       01.12.2026
 
       - Stefan hört auf
+      - Compiler für Brainfuck
+      - lokale LLM Modelle
+      - Ryzen AI Prozessoren
+      - parallele Prozesse auf Mikrocontrollern stabil halten
+      - Zeitpunkt der nächsten Chemnitzer Linuxtage
+      - Eigenschaften von S-GPT
 
-    editor: dewomser
+    editor: dewomser, hush1981                                                                                                                             
 
   - monat: 11
     inhalt: |-
@@ -73,7 +79,7 @@ linuxuser:
       - Google Pixel Hassliebe
     
     link: /_linkliste/wolust260901
-    editor: dewomser
+    editor: dewomser, hush1981
 
   - monat: 08
     inhalt: |-
